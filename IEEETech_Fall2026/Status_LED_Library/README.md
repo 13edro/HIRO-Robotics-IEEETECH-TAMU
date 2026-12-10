@@ -38,7 +38,7 @@ After startup, call `active_green()` before an action and `idle_green()` after i
 
 Task creation failure uses solid red as a fallback. Startup detects task-creation failure, LED startup timeout and neutral-stance timeout. It does not measure battery voltage or confirm physical servo position. Servos may still receive electrical power in standby, and a startup failure after attachment may leave them attached. Error indication does not remove power or stop movement by itself.
 
-## Examples (v1.0.2)
+## Examples (v1.0.1)
 
 - Status_Test: serial commands 0, 1, 2 test the patterns without additional motion.
 - Rotate_Test: send 1 for a short rotation (ROTATION_SPEED = 12, 3-second automatic stop), 0 to interrupt and return to neutral. Green stays solid through the return, then blinks again. Support the robot while testing.
